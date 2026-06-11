@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Bash(npm *)",
+      "Bash(git *)",
+      "Bash(node *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(PORT=3001 node server.js)",
+      "Bash(curl -s http://localhost:3001)"
+    ],
+    "deny": [
+      "Bash(rm-rf*)"
+    ]
+  },
+  "model": "sonnet",
+  "autocompactThreshold": 80
+}

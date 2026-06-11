@@ -1,0 +1,6 @@
+# .claudeignore 
+node modules/
+.next/
+dist/
+*.1og
+.env
